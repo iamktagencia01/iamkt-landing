@@ -1100,6 +1100,56 @@ POSTS.push({
   ],
 });
 
+
+POSTS.push({
+  slug: "inventario-desordenado-comercio-colombia",
+  title: "Inventario desordenado: cuánto te cuesta vender sin saber qué tienes",
+  description: "Una guía práctica para restaurantes, distribuidoras, comercios y PyMEs colombianas que pierden tiempo y ventas por inventarios en varias hojas, chats y libretas.",
+  image: "/blog-images/automatizacion.png",
+  imageAlt: "Panel de inventario conectado con pedidos, alertas y operación de un negocio",
+  date: "2026-12-01",
+  category: "Automatización",
+  readTime: "8 min",
+  published: true,
+  content: [
+    { t: "p", x: "El cliente pregunta si hay disponibilidad. Alguien revisa una hoja de cálculo, escribe al bodeguero o busca una foto del inventario en WhatsApp. Mientras llega la respuesta, el cliente compra en otro lado. En otro caso, el pedido sí existe, pero el producto está en otra sede, reservado o vencido. El problema no es solo perder una venta: es operar todos los días con una versión distinta de la verdad." },
+    { t: "quote", x: "Si para saber qué tienes debes preguntarle a tres personas, no tienes inventario: tienes rumores repartidos." },
+    { t: "h2", x: "Por qué duele en horas y en pesos" },
+    { t: "p", x: "Supongamos una distribuidora con 25 consultas de disponibilidad por semana. Si cada consulta exige 8 minutos entre buscar, confirmar y responder, son 200 minutos, o 3 horas y 20 minutos semanales. En cuatro semanas, el ejemplo suma unas 13 horas. Si la hora cargada de la persona cuesta $20.000 COP, el tiempo equivale a $260.000 COP mensuales. Son supuestos para entender el cálculo, no una promesa ni un promedio del mercado." },
+    { t: "p", x: "A eso se agregan costos menos visibles: compras duplicadas, pedidos que se preparan con datos viejos, ventas que se cancelan por falta de certeza, productos que vencen sin rotación y vendedores que dejan de atender clientes para confirmar existencias. En un restaurante, una diferencia entre la receta y el conteo puede traducirse en compras urgentes o faltantes durante el servicio. En una distribuidora, una promesa de entrega incorrecta deteriora la confianza." },
+    { t: "h2", x: "Lo que muchas empresas hacen hoy y por qué falla" },
+    { t: "ul", x: ["Llevan una hoja por sede y otra para pedidos, sin un responsable de conciliarlas.", "Actualizan entradas y salidas al final del día, cuando ya nadie recuerda todos los movimientos.", "Confunden inventario físico, inventario disponible e inventario reservado.", "Responden por WhatsApp con base en una foto antigua o en la memoria del vendedor.", "Compran más para cubrir la incertidumbre, aunque el producto sí esté en otra ubicación.", "Instalan una herramienta antes de definir códigos, unidades, responsables y reglas." ] },
+    { t: "h2", x: "La solución empieza por definir qué significa ‘disponible’" },
+    { t: "p", x: "Antes de automatizar, separa al menos cuatro estados: existencia física, unidades reservadas, unidades disponibles para vender y unidades en tránsito. Un producto puede aparecer en bodega, pero no estar disponible porque ya está comprometido con un pedido. Esa definición evita que el sistema entregue respuestas técnicamente correctas pero comercialmente equivocadas." },
+    { t: "table", head: ["Estado", "Qué significa", "Quién lo actualiza"], rows: [["Físico", "Lo contado en una sede o bodega", "Responsable de inventario"], ["Reservado", "Comprometido con un pedido aún no entregado", "Ventas o despacho"], ["Disponible", "Físico menos reservado y bloqueado", "Sistema según reglas"], ["En tránsito", "Comprado o transferido, pero no recibido", "Compras o logística"]] },
+    { t: "h2", x: "Cómo ordenar el inventario paso a paso" },
+    { t: "ol", x: ["Crea una fuente única: una tabla o sistema donde cada producto tenga código, nombre, unidad de medida, sede, existencia y estado. No empieces con campos que nadie usará.", "Haz un conteo inicial y registra la fecha. Si hay diferencias, documenta el ajuste; no las escondas en una nueva hoja.", "Define el flujo de movimientos: compra recibida, venta, devolución, traslado, merma, producción o consumo interno.", "Asigna un responsable por movimiento y un momento de registro. ‘Alguien lo actualiza’ no es un control.", "Configura alertas para mínimos, productos próximos a vencer y pedidos sin confirmar. Una alerta debe tener dueño y acción.", "Conecta la consulta comercial al dato real: catálogo, CRM, WhatsApp o formulario deben leer la misma disponibilidad.", "Revisa semanalmente una muestra y compara sistema contra conteo físico. La calidad se mantiene con controles pequeños y frecuentes."] },
+    { t: "h2", x: "Qué automatizar primero" },
+    { t: "p", x: "Empieza por los movimientos que más se repiten y más errores generan: registrar pedidos, descontar unidades reservadas, avisar mínimos y confirmar transferencias entre sedes. Después puedes conectar la disponibilidad con WhatsApp para que el equipo responda usando datos actuales. La automatización debe preparar la decisión; un responsable conserva el control sobre ajustes, compras y excepciones." },
+    { t: "h3", x: "Para un restaurante" },
+    { t: "p", x: "Prioriza consumo de insumos, compras, mermas y alertas de productos críticos. No necesitas comenzar con una predicción sofisticada: necesitas que la receta, la compra y el conteo hablen de la misma unidad." },
+    { t: "h3", x: "Para una distribuidora" },
+    { t: "p", x: "Prioriza inventario por sede, reservas de pedidos, transferencias y consulta de disponibilidad para ventas. La existencia total de la empresa no basta si el cliente necesita entrega desde una ubicación específica." },
+    { t: "h3", x: "Para comercio y servicios" },
+    { t: "p", x: "Prioriza catálogo, disponibilidad, agenda o capacidad y seguimiento de solicitudes. En servicios, ‘inventario’ también puede ser horas, cupos, equipos o materiales disponibles." },
+    { t: "h2", x: "Cuándo NO vale la pena automatizar todavía" },
+    { t: "ul", x: ["Cuando el catálogo cambia tan poco que un conteo semanal resuelve el problema.", "Cuando no existe una persona responsable de registrar entradas y salidas.", "Cuando los nombres y unidades cambian según quién escribe y no hay códigos mínimos.", "Cuando el problema real es comprar sin política, no la falta de software.", "Cuando el volumen es pequeño y la implementación costaría más tiempo que el control manual simplificado."] },
+    { t: "h2", x: "Cómo medir si el cambio funciona" },
+    { t: "p", x: "Mide antes de implementar: tiempo para responder una consulta de disponibilidad, diferencias entre conteo físico y sistema, pedidos cancelados por faltantes, compras urgentes y horas dedicadas a reconciliar información. Después compara el mismo periodo y el mismo alcance. Si no existe una línea base, no atribuyas el resultado a la herramienta: primero mejora la medición." },
+    { t: "p", x: "La calculadora de [costo de procesos manuales](/herramientas/costo-proceso) te ayuda a convertir horas y frecuencia en un costo mensual y anual con tus propios supuestos. También puedes descargar la [guía del cálculo manual](/guias/costo-proceso-manual.pdf) para hacer el diagnóstico con tu equipo antes de comprar o construir una solución." },
+    { t: "h2", x: "El cierre: una sola verdad para vender mejor" },
+    { t: "p", x: "El inventario no se ordena comprando un panel bonito. Se ordena cuando cada movimiento tiene una definición, un responsable y un momento de registro. Luego sí tiene sentido automatizar alertas, consultas y actualizaciones. Para una PyME colombiana, el primer objetivo no es predecirlo todo: es responder con confianza qué hay, dónde está, qué está comprometido y qué se puede entregar." },
+    { t: "p", x: "En IAmkt ayudamos a mapear el proceso, definir la fuente única y conectar inventario con ventas, WhatsApp, pedidos o reportes, empezando por un piloto verificable y sin prometer ahorros que todavía no se han medido." }
+  ],
+  faq: [
+    { q: "¿Cómo saber si mi inventario está desordenado?", a: "Mide cuánto tardas en responder disponibilidad, cuántas diferencias aparecen al contar físicamente y cuántos pedidos se cancelan por faltantes. Si varias personas manejan versiones distintas, ya existe un problema de control." },
+    { q: "¿Qué debe tener un inventario digital básico?", a: "Código, nombre, unidad de medida, sede, existencia, reservas, disponibilidad, movimientos y responsable de actualización. Es mejor una fuente sencilla y consistente que muchos campos abandonados." },
+    { q: "¿Qué automatizar primero en inventario?", a: "Empieza por registrar pedidos, descontar reservas, alertar mínimos y confirmar transferencias. Son movimientos repetitivos que pueden conectarse después con WhatsApp, CRM o reportes." },
+    { q: "¿Necesito un software especializado?", a: "No siempre. Si el volumen es pequeño, una tabla bien diseñada y un proceso claro pueden bastar. El software se justifica cuando hay varias sedes, muchos movimientos o un costo medible por errores y demora." },
+    { q: "¿Cómo calculo cuánto me cuesta el inventario manual?", a: "Registra durante una semana cuántas consultas, conteos y correcciones haces, cuánto dura cada tarea y cuál es el costo cargado por hora. Con esos supuestos puedes calcular un costo propio en la calculadora de procesos manuales." }
+  ],
+});
+
 export function getPublishedPosts(): Post[] {
   return POSTS.filter((p) => p.published).sort((a, b) => (a.date < b.date ? 1 : -1));
 }
@@ -1160,6 +1210,12 @@ export const POST_CTAS: Record<
     title: "Pon tu cobranza en orden antes de automatizarla",
     text: "Revisamos tu cartera, definimos la política de cobro y conectamos los recordatorios a tu facturación y a WhatsApp. El diagnóstico inicial es gratuito.",
     button: "Agenda un diagnóstico de cartera",
+    link: "/?diagnostico=1",
+  },
+  "inventario-desordenado-comercio-colombia": {
+    title: "Deja de vender con una versión distinta del inventario",
+    text: "Mapeamos tus movimientos, definimos disponibilidad real y conectamos inventario con ventas y WhatsApp, empezando por un piloto medible.",
+    button: "Ordena tu inventario",
     link: "/?diagnostico=1",
   },
 };
