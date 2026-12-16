@@ -1150,6 +1150,72 @@ POSTS.push({
   ],
 });
 
+POSTS.push({
+  slug: "cotizaciones-lentas-ventas-colombia",
+  title: "Cotizaciones que tardan días: cuánto te cuesta hacerlas a mano",
+  description:
+    "Si un presupuesto tarda dos o tres días en salir, el cliente ya está escuchando a otro. Cómo ordenar el armado de cotizaciones y qué automatizar primero.",
+  image: "/blog-images/automatizacion.png",
+  imageAlt: "Flujo de cotizaciones con documentos, catálogo de precios y seguimiento comercial automatizado",
+  date: "2026-12-16",
+  category: "Automatización",
+  readTime: "8 min",
+  published: true,
+  content: [
+    { t: "p", x: "Un cliente escribe el lunes pidiendo una cotización. El vendedor anota los ítems en una libreta, busca el precio en una hoja que guarda en su escritorio, pregunta por WhatsApp si hay descuento para ese volumen y al día siguiente arma el documento. El jueves lo envía. Para entonces el cliente ya compró en otro lado, o ya se enfrió, y el esfuerzo se quedó en un archivo que nadie volvió a abrir." },
+    { t: "quote", x: "Una cotización que tarda tres días no compite por precio: compite por paciencia, y el cliente casi nunca tiene." },
+    { t: "h2", x: "Por qué duele en horas y en pesos" },
+    { t: "p", x: "Supongamos una empresa de servicios o una distribuidora que emite 40 cotizaciones al mes. Si cada una toma 35 minutos entre recibir la solicitud, buscar precios, armar el documento, aprobar descuentos y enviar, son unas 23 horas al mes dedicadas solo a cotizar. Con una hora cargada de ejemplo de $18.000 COP, eso equivale a unos $420.000 COP mensuales. Son supuestos para mostrar el cálculo, no un promedio del mercado." },
+    { t: "p", x: "El costo grande no está en esas horas, sino en lo que no se cierra. Si una de cada diez cotizaciones se pierde porque el cliente consiguió respuesta antes, y el ticket promedio del ejemplo es de $1.500.000 COP, son $6.000.000 COP al mes que salieron de la lista de oportunidades sin que nadie decidiera perderlos. A eso se suma el retrabajo: correcciones por precio mal copiado, versiones distintas del mismo documento y llamadas para saber en qué va el pedido." },
+    { t: "p", x: "Hay un costo adicional que casi nadie anota: la dependencia de una persona. Cuando solo el dueño o un vendedor experimentado conoce los precios y aprueba los descuentos, las cotizaciones se detienen cuando esa persona está en una visita, en una reunión o de vacaciones. La empresa no pierde velocidad por falta de trabajo, la pierde porque el conocimiento está en una sola cabeza." },
+    { t: "h2", x: "Por qué una cotización se demora tanto" },
+    { t: "ul", x: ["Los precios viven en la cabeza del dueño, en una hoja vieja o en un chat, y cada vendedor usa la versión que tiene a mano.", "Los descuentos se piden por WhatsApp y se quedan ahí, esperando una respuesta que a veces llega al día siguiente.", "Cada vendedor tiene su propia plantilla: cambian las condiciones, el IVA, el flete y la validez.", "El cliente pide una variación de cantidades y el documento se rehace desde cero en lugar de ajustarse.", "El seguimiento está en la memoria del vendedor: si no lo recuerda, la cotización muere en silencio.", "Nadie mide cuánto tarda una cotización en salir, así que nadie sabe que el problema existe." ] },
+    { t: "h2", x: "Lo que se hace hoy y por qué falla" },
+    { t: "p", x: "La mayoría de empresas pequeñas trabaja con un archivo de Excel, un PDF de modelo y el WhatsApp como centro de operaciones. El problema no es la herramienta: una tabla bien usada puede servir. El problema es que no hay una sola fuente de precios, ni una regla de descuentos, ni un registro de lo que se cotizó. Sin eso, cualquier sistema, incluso uno automático, produce documentos rápidos pero equivocados." },
+    { t: "p", x: "También falla el orden. Muchas empresas intentan automatizar la cotización antes de definir el catálogo. El resultado es un formulario que copia errores más rápido, y un equipo que pierde confianza en la herramienta." },
+    { t: "h2", x: "La solución paso a paso" },
+    { t: "ol", x: ["Define qué significa una cotización completa. Para tu negocio debe tener cliente, NIT o identificación, ítems con cantidad y unidad, precio unitario, IVA desglosado, flete si aplica, tiempo de entrega, forma de pago, validez de la oferta y responsable.", "Construye un catálogo único de productos o servicios. Cada referencia necesita nombre, unidad, precio base, margen mínimo y si su precio requiere aprobación. Si el precio se negocia caso por caso, escribe la regla: hasta cuánto puede descontar cada rol.", "Escribe la política de descuentos en una página. Quién aprueba, hasta qué porcentaje, con qué condición de pago y en cuánto tiempo responde. Una regla escrita elimina la mitad de los chats de espera.", "Usa una plantilla única con tu identidad. Mismo formato, mismas condiciones legales, mismo pie con datos de contacto y enlace de seguimiento.", "Registra cada cotización con número consecutivo, fecha, estado, responsable y próxima acción. Sin registro no hay seguimiento y sin seguimiento no hay venta.", "Define un ritmo de seguimiento. Por ejemplo, un mensaje cordial a los dos días hábiles, una llamada al quinto y un cierre amable al décimo. El plazo exacto depende de tu ciclo de venta.", "Mide tiempos y resultados durante cuatro semanas: cuánto tarda salir una cotización, qué porcentaje se aprueba, cuántas se pierden por demora y cuánto vale cada una." ] },
+    { t: "table", head: ["Etapa", "Cómo se hace hoy", "Cómo queda con el proceso ordenado"], rows: [
+      ["Solicitud", "Llega por WhatsApp, correo o llamada, sin formato", "Ficha única con ítems, cantidades y datos del cliente"],
+      ["Precios", "Se consultan en hojas o con el dueño", "Catálogo con un precio base y reglas de descuento"],
+      ["Documento", "Cada vendedor arma el suyo", "Plantilla única que se llena desde el catálogo"],
+      ["Aprobación", "Se pide por chat y espera", "Regla escrita con responsable y plazo"],
+      ["Seguimiento", "Depende de la memoria del vendedor", "Alerta con fecha y siguiente acción"],
+      ["Medición", "No existe", "Tiempo de emisión, aprobación y cierre por vendedor"] ] },
+    { t: "h2", x: "Qué automatizar primero" },
+    { t: "p", x: "Empieza por el armado del documento. Si el catálogo ya existe y los precios son confiables, la solicitud del cliente puede convertirse en una cotización con formato, numeración y datos completos, y una persona solo revisa antes de enviar. Eso ataca el cuello de botella más visible: el tiempo entre el pedido y la respuesta." },
+    { t: "p", x: "Después automatiza el registro y el seguimiento. Un sistema que crea la cotización, guarda su estado y programa un recordatorio a los dos días hábiles libera al vendedor para hablar con clientes en lugar de perseguir archivos. Lo último que conviene automatizar es la respuesta a objeciones y el descuento: eso sigue siendo decisión humana, con reglas claras." },
+    { t: "p", x: "No hace falta cambiar todo el sistema para empezar. En muchos casos basta una hoja compartida con el catálogo, un formato único y un tablero simple donde cada cotización tiene estado y fecha de seguimiento. Cuando ese proceso ya funciona y el volumen lo justifica, se conectan las herramientas que el equipo ya usa, como WhatsApp, el correo o el CRM, para que el documento se genere desde el mismo catálogo y el seguimiento no dependa de recordar." },
+    { t: "h3", x: "En una distribuidora" },
+    { t: "p", x: "La prioridad es el catálogo por referencias, el precio por volumen y la disponibilidad. Una cotización que promete un producto agotado cuesta más que una lenta. Antes de automatizar, conecta el catálogo con el inventario disponible." },
+    { t: "h3", x: "En un restaurante o catering" },
+    { t: "p", x: "Las cotizaciones de eventos tienen reglas por persona, menú, montaje y fecha. La automatización útil es la que arma el documento y calcula el total con esas reglas, sin tocar la decisión del chef sobre lo que se puede preparar." },
+    { t: "h3", x: "En servicios profesionales" },
+    { t: "p", x: "El alcance cambia en cada propuesta. Aquí conviene automatizar la estructura, los tiempos de entrega y el seguimiento, y dejar el alcance como una parte que una persona redacta y revisa." },
+    { t: "h2", x: "Cuándo NO vale la pena automatizar" },
+    { t: "ul", x: ["Cuando emites menos de diez cotizaciones al mes: una plantilla bien hecha y un correo resuelven el problema sin montar nada.", "Cuando cada precio se negocia desde cero y no existe un precio base, porque el sistema no puede inventar la regla que no está escrita.", "Cuando el problema real es que no hay catálogo ni responsable de actualizarlo. Automatizar sobre precios viejos multiplica los errores.", "Cuando compites por licitaciones o contratos marco con pliegos distintos en cada caso: el valor está en la redacción, no en la velocidad del formato.", "Cuando el equipo no va a usar la herramienta. Una solución que nadie adopta no reduce ningún costo." ] },
+    { t: "h2", x: "Cómo saber si tu caso lo justifica" },
+    { t: "p", x: "Toma una semana y anota lo básico: cuántas cotizaciones emitiste, cuánto tiempo tomó cada una desde la solicitud hasta el envío, cuántas se aprobaron y cuántas se perdieron sin respuesta. Con esos datos ya tienes una línea base propia." },
+    { t: "p", x: "La calculadora de [costo de procesos manuales](/herramientas/costo-proceso) convierte esas horas y esa frecuencia en un costo mensual y anual, con tu hora cargada y tus supuestos. Si prefieres hacerlo con papel y equipo, descarga la [guía del cálculo manual](/guias/costo-proceso-manual.pdf) y sigue los mismos pasos." },
+    { t: "h2", x: "El cierre" },
+    { t: "p", x: "Una cotización no es un trámite: es la primera prueba de cómo trabaja tu negocio. Si el cliente pide algo y le respondes en horas, con precios correctos y condiciones claras, ya ganaste una ventaja antes de discutir el precio. Si tarda tres días, por bueno que sea tu producto, la conversación ya la está liderando otro." },
+    { t: "p", x: "En IAmkt ayudamos a ordenar el catálogo, escribir las reglas de descuento y conectar el armado y el seguimiento de cotizaciones con tus herramientas actuales. Empezamos con un piloto medible y no prometemos ahorros que tu propia medición no confirme." }
+  ],
+  cta: {
+    title: "Responde una cotización el mismo día, sin depender de una sola persona",
+    text: "Revisamos tu catálogo y tu proceso de cotización, definimos reglas de descuento y conectamos el armado y el seguimiento. El diagnóstico inicial es gratuito.",
+    button: "Agenda un diagnóstico comercial",
+  },
+  faq: [
+    { q: "¿Qué es una cotización automatizada?", a: "Es un documento que se arma a partir de un catálogo de precios y una plantilla única, con los datos del cliente y los ítems solicitados. La persona revisa y aprueba antes de enviar; la automatización quita el copiado y el formateo manual." },
+    { q: "¿Cuánto debe tardar una cotización?", a: "El mismo día cuando el ítem es estándar y el precio está en el catálogo. Si requiere un alcance especial o una aprobación de descuento, debe haber un plazo definido y una persona responsable de responderlo." },
+    { q: "¿Sirve para distribuidoras y restaurantes?", a: "Sí. En distribuidoras ahorra el armado repetido de listas de precios por volumen. En restaurantes y catering sirve para eventos con menús, número de personas y fechas. Lo importante es que exista un catálogo con reglas claras." },
+    { q: "¿La automatización reemplaza al vendedor?", a: "No. El vendedor deja de buscar precios y de llenar formatos para dedicarse a conversar, negociar y hacer seguimiento. Los descuentos y las excepciones siguen necesitando criterio humano." },
+    { q: "¿Cómo calculo cuánto me cuesta cotizar?", a: "Registra una semana de cotizaciones, el tiempo total de cada una, la hora cargada de quien las hace y el ticket promedio. Con eso puedes estimar el costo mensual en la calculadora de procesos manuales y compararlo con lo que vale una venta perdida." }
+  ],
+});
+
+
 export function getPublishedPosts(): Post[] {
   return POSTS.filter((p) => p.published).sort((a, b) => (a.date < b.date ? 1 : -1));
 }
@@ -1216,6 +1282,12 @@ export const POST_CTAS: Record<
     title: "Deja de vender con una versión distinta del inventario",
     text: "Mapeamos tus movimientos, definimos disponibilidad real y conectamos inventario con ventas y WhatsApp, empezando por un piloto medible.",
     button: "Ordena tu inventario",
+    link: "/?diagnostico=1",
+  },
+  "cotizaciones-lentas-ventas-colombia": {
+    title: "Responde una cotización el mismo día, sin depender de una sola persona",
+    text: "Revisamos tu catálogo y tu proceso de cotización, definimos reglas de descuento y conectamos el armado y el seguimiento. El diagnóstico inicial es gratuito.",
+    button: "Agenda un diagnóstico comercial",
     link: "/?diagnostico=1",
   },
 };
